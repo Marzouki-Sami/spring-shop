@@ -26,7 +26,7 @@
         <bootstrap-icons.version>1.13.2</bootstrap-icons.version>
         <leaflet.version>1.9.4</leaflet.version>
         <openhtmltopdf.version>1.0.10</openhtmltopdf.version>
-        <zxing.version>3.5.4</zxing.version>
+        <zxing.version>3.6.0</zxing.version>
     </properties>
 
     <dependencies>
